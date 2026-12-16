@@ -100,9 +100,13 @@ python main.py
 테스트를 돌리려면 pytest 가 필요합니다.
 
 ```bash
-pip install pytest
-pytest -v
+python -m pip install pytest
+python -m pytest -v
 ```
+
+- 윈도우에서 `pytest -v` 만 치면 「'pytest' 용어가 … 인식되지 않습니다」 가 날 수 있습니다.
+  pytest 가 설치된 폴더가 PATH 에 없어서 그렇습니다. 위처럼 `python -m pytest -v` 로 치면 됩니다.
+- 맥 · 리눅스에서는 `python` 대신 `python3` 을 치세요.
 
 테스트 함수 8개 (경계값 parametrize 6가지를 포함해 13개 실행). 무엇을 막는 테스트인지는
 `test_project.py` 의 함수 이름을 보세요 — 정상 행 · 빈 칸 · 최댓값 80,000원 경계 · 파일 없음 오류 ·
